@@ -1,0 +1,13 @@
+1 Search passes three inputs and stores both returned rows.
+2 Second button selects the second row by ID.
+3 Request includes selected fare and passenger email, without cabin class.
+4 Resolved save closes modal and dispatches success.
+5 After success, editing a city assigns the value then throws a console.log TypeError in this mock.
+6 Failed repeat search retains the previous rows.
+7 Blank search calls Apex mock and enables the table before the promise resolves.
+8 Empty response leaves table enabled with zero rows.
+9 Slower first search replaces newer results.
+10 Blank passenger form reaches the booking mock.
+11 Two rapid confirmations issue two calls.
+12 Rejected saves leave the modal open with console errors and no toast.
+13 Close and reopen for another flight retains previous passenger values.

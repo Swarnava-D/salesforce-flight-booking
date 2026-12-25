@@ -1,0 +1,36 @@
+/* Style for the flight search component */
+
+:host
+{
+    /* styling Hooks */
+    --slds-c-card-color-background:#8ce5f5dd;
+
+}
+.app
+{
+    background-color: #eef7ff;
+}
+/* Style for the input fields */
+lightning-input {
+    margin: 10px 0;
+    font-size: 15px;
+    color: #16325c;
+}
+/* Style for the table */
+table {
+    width: 100%;
+    border: 1px solid #cfe4f7;
+    border-collapse: collapse;
+    font-size: 15px;
+    color: #1f3349;
+}
+th {
+    background-color: #d8ecff;
+    color: #0b2a4a;
+    font-weight: bold;
+    padding: 10px;
+}
+td {
+    padding: 10px;
+    font-size: 15px;
+}
